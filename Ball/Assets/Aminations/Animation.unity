@@ -493,8 +493,8 @@ GameObject:
   - component: {fileID: 1912202952}
   m_Layer: 0
   m_Name: SpawnPlayer1
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
+  m_TagString: Player
+  m_Icon: {fileID: -964228994112308473, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
@@ -507,7 +507,7 @@ Transform:
   m_GameObject: {fileID: 1912202951}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.21098, y: -1.0524502, z: -2.8111901}
+  m_LocalPosition: {x: 1.85, y: 0.29, z: -0.34}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -523,6 +523,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1979211821}
   - component: {fileID: 1979211820}
+  - component: {fileID: 1979211822}
   m_Layer: 0
   m_Name: Character Manager
   m_TagString: Untagged
@@ -566,7 +567,7 @@ MonoBehaviour:
     m_Reference: {fileID: -1253096022940640886, guid: 47958714efc1ea645b868b1dc72d80ad, type: 3}
   m_PlayerPrefab: {fileID: 9109164195543005343, guid: 87ad1484b74573d418aeea91a7f1042f, type: 3}
   m_SplitScreen: 1
-  m_MaintainAspectRatioInSplitScreen: 0
+  m_MaintainAspectRatioInSplitScreen: 1
   m_FixedNumberOfSplitScreens: -1
   m_SplitScreenRect:
     serializedVersion: 2
@@ -589,6 +590,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1979211822
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1979211819}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2af0a739f43e046469d38b7200540339, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerSpawn
+  playerPrefab: {fileID: 9109164195543005343, guid: 87ad1484b74573d418aeea91a7f1042f, type: 3}
+  spawnPlayer1: {fileID: 1912202952}
+  spawnPlayer2: {fileID: 2047404502}
 --- !u!1 &2047404501
 GameObject:
   m_ObjectHideFlags: 0
@@ -600,8 +616,8 @@ GameObject:
   - component: {fileID: 2047404502}
   m_Layer: 0
   m_Name: SpawnPlayer2
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
+  m_TagString: Player
+  m_Icon: {fileID: 419385456094870383, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
@@ -614,7 +630,7 @@ Transform:
   m_GameObject: {fileID: 2047404501}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.78902, y: -1.0524502, z: -2.8111901}
+  m_LocalPosition: {x: -2.46, y: 0, z: -0.85}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
